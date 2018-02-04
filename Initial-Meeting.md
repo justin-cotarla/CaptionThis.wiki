@@ -13,4 +13,4 @@ https://lh5.googleusercontent.com/fOgsgMPxIpthA6y9PPbyQJCyiSPfPyXapHLQFriARtwqt7
 **Minutes** <br />
 _Website theme_: Users will upload images and others will be able to comment caption suggestions. <br />
 _Website name_: CaptionThis <br />
-After discussion the theme and name of the website, the team downloaded their ideal IDEs and Docker. The team then cloned the repository and ensured that everyone had all appropriate files on their computers.
+After discussing the theme and name of the website, the team downloaded their ideal IDEs and Docker. The team then cloned the repository and ensured that everyone had all appropriate files on their computers.
