@@ -1,20 +1,20 @@
 Meeting from 11h30 - 1h00
 
-**Attended**
+**Attended** <br />
 Justin Cotarla, Jeremiah David Wreh, Krishna Patel, Yasmine Ghassemi, Constantina Roumeliotis, Maher Hassanain, Derek Yu
 
 **Summary** <br />
 Discussion and selection of website features for the website
 
-**Terminology**
+**Terminology** <br />
 The team must first establish the proper terminology to be used during the development of the website.
-Moment: Image that will be uploaded by the user. This is considered as the "question" that users will be posting on the site.
+Moment: Image that will be uploaded by the user. This is considered as the "question" that users will be posting on the site. <br />
 Caption: Comments/replies that users will respond with. These captions will be "comments" on the moments. 
 
-**Minutes**
+**Minutes** <br />
 The objective of the meeting is to discuss the essential features that will be on the website.
 
-User management:
+User management:<br />
 •	Registration page: User will be able to create an account consisting of a username/password
 •	Login page: User will use their username/password to login into their account
 •	Logout
