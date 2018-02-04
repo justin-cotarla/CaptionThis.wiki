@@ -7,4 +7,4 @@ Justin Cotarla, Jeremiah David Wreh, Krishna Patel, Yasmine Ghassemi, Constantin
 Initial meeting to discuss the structure of the website and manner in which we will operate
 
 **Minutes** <br />
---
+https://lh5.googleusercontent.com/fOgsgMPxIpthA6y9PPbyQJCyiSPfPyXapHLQFriARtwqt7f0IUz8aEmdTURkOO72tX801leoOd6nENpvoFhS=w1919-h908-rw
