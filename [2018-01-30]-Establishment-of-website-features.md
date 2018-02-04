@@ -3,7 +3,7 @@ Meeting from 11h30 - 1h00
 **Attended**
 Justin Cotarla, Jeremiah David Wreh, Krishna Patel, Yasmine Ghassemi, Constantina Roumeliotis, Maher Hassanain, Derek Yu
 
-**Summary**
+**Summary** <br />
 Discussion and selection of website features for the website
 
 **Terminology**
