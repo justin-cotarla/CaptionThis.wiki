@@ -16,17 +16,18 @@ Moments: ID, fk_user_ID | image_url, description, date_added<br />
 Captions: ID, fk_moment_ID, fk_caption_ID | content, date_added<br />
 
 /users/<br />
-PUT /users --> Create user
-GET /users/:user-id/ --> Fetch user profile
-POST /users/:user-id/ --> Edit user profile
+PUT /users --> Create user<br />
+GET /users/:user-id/ --> Fetch user profile<br />
+POST /users/:user-id/ --> Edit user profile<br />
 
 Moments<br />
-GET /moments/?user-id/ --> Gets moments for specific user
-GET /moments/ --> Gets moments sorted by date
-PUT /moments/ --> Create a moment
+GET /moments/?user-id/ --> Gets moments for specific user<br />
+GET /moments/ --> Gets moments sorted by date<br />
+PUT /moments/ --> Create a moment<br />
 
 Captions<br />
-GET /captions/?user-id --> Gets captions for specific user
-GET /captions/:caption-id --> Gets specific caption
-GET /captions/?moment-id --> Gets captions for moment
+GET /captions/?user-id --> Gets captions for specific user<br />
+GET /captions/:caption-id --> Gets specific caption<br />
+GET /captions/?moment-id --> Gets captions for moment<br />
 
+We then looked at the issues created in Git and assigned the tasks for Sprint 2.
