@@ -15,4 +15,4 @@ Logging team meeting information
 
 **Week of the 5th of February**
 
-[[2018 02 06] User Registration, Login, Logout Meeting](https://github.com/justin-cotarla/CaptionThis/wiki/Initial-Meeting)
+[[2018 02 06] User Registration, Login, Logout Meeting](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-02-06%5D-User-Registration,-Login,-Logout-Meeting)
