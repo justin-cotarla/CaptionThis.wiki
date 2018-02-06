@@ -7,4 +7,4 @@ Constantina Roumeliotis, Maher Hassanain, Justin Cotarla
 Planning out the user registration, login, logout
 
 **Minutes**<br />
-Meeting minutes to be added as we go
+Separation of tasks and introduction to the database
