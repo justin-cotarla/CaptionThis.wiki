@@ -7,7 +7,7 @@ Justin Cotarla, Jeremiah David Wreh, Krishna Patel, Yasmine Ghassemi, Constantin
 Discussion and selection of website features for the website
 
 **Terminology** <br />
-The team must first establish the proper terminology to be used during the development of the website.
+The team must first establish the proper terminology to be used during the development of the website.<br />
 Moment: Image that will be uploaded by the user. This is considered as the "question" that users will be posting on the site. <br />
 Caption: Comments/replies that users will respond with. These captions will be "comments" on the moments. 
 
