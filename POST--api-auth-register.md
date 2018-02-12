@@ -32,5 +32,6 @@ none
 ```
 ### Codes
 * 1: good
-* 2: username exists
-* 3: unknown error
+* 2: invalid input
+* 3: username exists
+* 4: unknown error
