@@ -17,6 +17,7 @@ none
     'username': string,
     'password': string
 }
+```
 
 ### Params
 none
