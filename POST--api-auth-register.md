@@ -1,3 +1,6 @@
+## Endpoint
+`/api/auth/register`
+
 ## Description
 Register a new user
 
