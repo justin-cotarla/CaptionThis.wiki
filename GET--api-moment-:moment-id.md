@@ -1,3 +1,6 @@
+## Endpoint
+`/api/moment/:moment-id`
+
 ## Description
 Return moment information matching `:moment-id`
 
