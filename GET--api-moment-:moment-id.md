@@ -1,5 +1,5 @@
 ## Endpoint
-`/api/moment/:moment-id`
+`/api/moment/`
 
 ## Description
 Return moment information matching `:moment-id`
@@ -15,7 +15,7 @@ none
 none
 
 ### Params
-none
+```limit, default: 20```
 
 ## Response
 ### Body
