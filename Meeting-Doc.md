@@ -13,6 +13,12 @@ Logging team meeting information
 
 [[2018 02 02] Weekly In Person Meeting](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-02-02%5D-Weekly-In-Person-Meeting)
 
+
 **Week of the 5th of February**
 
 [[2018 02 06] Scrum](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-02-06%5D-Scrum)
+
+
+**Week of the 12th of February**
+
+[[2018 02 12] Git Organization Discussion]()
