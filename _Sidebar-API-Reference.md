@@ -6,4 +6,4 @@
     * [PUT /api/moments](https://github.com/justin-cotarla/CaptionThis/wiki/PUT--api-moments-)
 * **Auth**
     * [POST /api/auth/register](https://github.com/justin-cotarla/CaptionThis/wiki/POST--api-auth-register)
-    * [POST /api/auth/logim](https://github.com/justin-cotarla/CaptionThis/wiki/POST--api-auth-login)
+    * [POST /api/auth/login](https://github.com/justin-cotarla/CaptionThis/wiki/POST--api-auth-login)
