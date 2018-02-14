@@ -15,8 +15,8 @@ none
 none
 
 ### Params
-id: int
-options: downvote, upvote
+* id: int
+* options: downvote, upvote
 
 ## Response
 ### Body
