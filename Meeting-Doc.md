@@ -22,4 +22,5 @@ Logging team meeting information
 **Week of the 12th of February**
 
 [[2018 02 12] Git Organization Discussion](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-02-12%5D-Git-Organization-Discussion)
+
 [[2018 02 13] Scrum](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-02-12%5D-Git-Organization-Discussion)
