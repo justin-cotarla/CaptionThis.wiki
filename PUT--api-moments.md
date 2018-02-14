@@ -1,5 +1,5 @@
 ## Endpoint
-`/api/moments/`
+`/api/moments`
 
 ## Description
 Save a newly created moment into the database and upload the moment to AWS S3.
@@ -33,3 +33,4 @@ none
 * 1: good
 * 2: invalid input
 * 3: unknown error
+* 4: unauthorized
