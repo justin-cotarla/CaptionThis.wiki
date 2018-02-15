@@ -7,3 +7,5 @@
 * **Auth**
     * [POST /api/auth/register](https://github.com/justin-cotarla/CaptionThis/wiki/POST--api-auth-register)
     * [POST /api/auth/login](https://github.com/justin-cotarla/CaptionThis/wiki/POST--api-auth-login)
+    * [GET  /api/auth/token](https://github.com/justin-cotarla/CaptionThis/wiki/POST--api-auth-token)
+
