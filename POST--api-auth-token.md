@@ -1,23 +1,18 @@
 ## Endpoint
-`/api/auth/register`
+`/api/auth/token`
 
 ## Description
-Register a new user
+Validates a token, and refreshes it
 
 ## Request
 ### Method
-`POST`
+`GET`
 
 ### Header
-none
+`Authorization: Bearer [token]`
 
 ### Body
-```
-{
-    'username': string,
-    'password': string
-}
-```
+none
 
 ### Params
 none
@@ -32,6 +27,6 @@ none
 ```
 ### Codes
 * 1: good
-* 2: invalid input
-* 3: username exists
+* 2: invalid token
+* 3: unauthorized
 * 4: unknown error
