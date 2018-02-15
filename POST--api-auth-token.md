@@ -6,13 +6,17 @@ Validates a token, and refreshes it
 
 ## Request
 ### Method
-`GET`
+`POST`
 
 ### Header
-`Authorization: Bearer [token]`
+none
 
 ### Body
-none
+```
+{
+    token: string,
+}
+```
 
 ### Params
 none
