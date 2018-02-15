@@ -31,6 +31,6 @@ none
 ```
 ### Codes
 * 1: good
-* 2: invalid token
-* 3: unauthorized
+* 2: invalid input
+* 3: invalid token
 * 4: unknown error
