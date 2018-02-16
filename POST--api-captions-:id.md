@@ -1,5 +1,5 @@
 ## Endpoint
-`/api/captions/{id}`
+`/api/captions/:id`
 
 ## Description
 Update the caption specified by the id in the path depending on the passed operation.
