@@ -15,6 +15,7 @@ none
 ```
 {
     'content': string,
+    'moment_id': int
 }
 ```
 
