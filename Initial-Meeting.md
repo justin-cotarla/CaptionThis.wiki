@@ -14,4 +14,4 @@ After discussing the theme and name of the website, the team downloaded their id
 
 **Production Environment & Continuous Integration** <br />
 Here is our initial idea of how to approach developing our website:
-https://lh5.googleusercontent.com/fOgsgMPxIpthA6y9PPbyQJCyiSPfPyXapHLQFriARtwqt7f0IUz8aEmdTURkOO72tX801leoOd6nENpvoFhS=w1919-h908-rw
+Image
