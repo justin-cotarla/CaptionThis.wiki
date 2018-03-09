@@ -33,4 +33,4 @@ Logging team meeting information
 
 **Week of the 5th of March**
 
-[[2018 03 02] Architecture]
+[2018 03 06] Architecture --> Diagram created
