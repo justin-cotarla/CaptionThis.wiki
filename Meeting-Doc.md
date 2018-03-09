@@ -33,6 +33,6 @@ Logging team meeting information
 
 **Week of the 5th of March**
 
-[[2018 03 06] Architecture & Coding Style](https://github.com/justin-cotarla/CaptionThis/wiki/Enforce-Coding-Style)
+[[2018 03 06] Architecture & Coding Style](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-06%5D-Architecture-&-Enforced-Coding-Style)
 
 [[2018 03 09] Scrum](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-09%5D-Scrum)
