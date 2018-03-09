@@ -35,4 +35,4 @@ Logging team meeting information
 
 [2018 03 06] Architecture --> Diagram created
 
-[[2018 03 09] Scrum](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-02%5D-Scrum)
+[[2018 03 09] Scrum](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-09%5D-Scrum)
