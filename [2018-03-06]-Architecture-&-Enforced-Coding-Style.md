@@ -12,3 +12,5 @@ The following link is used to configure a linter that helps to enforce the codin
 Similarly, the react app linter is used to enforce the coding style for the frontend component of the project: https://www.npmjs.com/package/eslint-config-react-app
 
 Architecture: *Insert picture here*
+
+Acceptance Testing: *Insert doc here*
