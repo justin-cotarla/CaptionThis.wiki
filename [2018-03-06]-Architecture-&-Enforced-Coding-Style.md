@@ -13,4 +13,4 @@ Similarly, the react app linter is used to enforce the coding style for the fron
 
 Architecture: *Insert picture here*
 
-Acceptance Testing: *Insert doc here*
+Acceptance Testing: https://docs.google.com/spreadsheets/d/1b8ttUYFz2NEfc4TMOnGLFpfFiHvGcr63vZdY6MltWcQ/edit?usp=sharing
