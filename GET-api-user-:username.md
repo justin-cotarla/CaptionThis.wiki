@@ -24,7 +24,7 @@ none
     user: {
         id: int,
         username: string,
-        dateCreated: string,
+        dateAdded: string,
     }
     code: int,
 }
