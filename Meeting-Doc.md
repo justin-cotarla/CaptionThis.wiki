@@ -38,3 +38,8 @@ Logging team meeting information
 [[2018 03 09] Scrum](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-09%5D-Scrum)
 
 [[2018 03 09] Acceptance Testing](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-09%5D-Acceptance-Testing)
+
+
+**Week of the 12th of March**
+
+[[2018 03 06] Scrum]()
