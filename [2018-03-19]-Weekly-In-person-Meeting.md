@@ -14,3 +14,8 @@ Sort moments: Additional feature is being added to sort through moments (by vote
 Create moment page: We will be removing the title field and simply leave the description field. This field will be for users to leave a "hint" as to what kind of caption they are looking for.
 
 Moment viewing page: Implement deleting and editing captions is complete and must be put on the UI.
+
+Risk Assessment: Label each issue on Git with a risk.
+- R1: Highest risk
+- R2: Medium risk
+- R3: Low risk
