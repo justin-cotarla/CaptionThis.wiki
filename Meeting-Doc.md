@@ -49,4 +49,4 @@ Logging team meeting information
 
 **Week of the 19th of March**
 
-[[2018 03 19] Scrum]()
+[[2018 03 19] Scrum](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-19%5D-Scrum)
