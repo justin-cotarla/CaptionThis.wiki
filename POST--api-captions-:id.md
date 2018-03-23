@@ -15,10 +15,11 @@ none
 ```
 {
     operation: string,
-    value: int
+    value: int, string
 }
 ```
 **- operation**
+* 'edit': changes the current caption to a new specified caption.
 * 'select': updates the caption to be marked as the accepted caption or as the rejected answer. Accepted values are -1, 0, 1.
 * 'vote': updates the caption's vote value. Accepted values are -1, 0, 1.
 
@@ -27,7 +28,7 @@ none
 
 ## Response
 ### Body
-For the 'select' operation:
+For the 'edit' and 'select' operation:
 ```
 {
     code: int,
@@ -43,6 +44,9 @@ For the 'vote' operation:
 ```
 ### Codes
 * 1: good
-* 2: invalid input
-* 3: unknown error
-* 4: unauthorized
+* 11: unauthorized
+* 21: invalid input
+* 22: invalid operation
+* 23: invalid user operation
+* 32: caption does not exist
+* 99: unknown error
