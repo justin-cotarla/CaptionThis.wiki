@@ -53,4 +53,4 @@ Logging team meeting information
 
 [[2018 03 20] Weekly In-person Meeting](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-20%5D-Weekly-In-person-Meeting)
 
-[[2018 03 21] ESLint Reports](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-20%5D-Weekly-In-person-Meeting)
+[[2018 03 21] ESLint Reports](https://github.com/justin-cotarla/CaptionThis/wiki/%5B2018-03-21%5D-ESLint-Reports)
