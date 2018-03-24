@@ -12,7 +12,11 @@ Edit moment with the corresponding id of `:id`.
 none
 
 ### Body
-
+```
+{
+    description: string,
+}
+```
 
 ### Params
 ```id```
